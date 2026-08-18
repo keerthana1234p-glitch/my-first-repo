@@ -1,0 +1,39 @@
+FAST API + CRUD
+API = Application Programming Interface
+basically the api is bridge to communicate with the frontend and backend 
+the front end means the webpage of our website
+the backend means the logic we build 
+here the ui of frontend sends requests to api if anything need and the,
+api sends the requests to the backend and the backend will send the response to the api
+finnally api will return response to frontend  
+
+FastAPI + CRUD
+FastAPI: A Python framework used to build APIs quickly.
+CRUD: The 4 basic operations we perform on data:
+C → Create / get
+R → Read   / post
+U → Update / put
+D → Delete  
+
+FastAPI + CRUD = Building an API that can create, read, update, and delete data
+
+
+Few commands 
+1.python -m venv venv =>
+python=> run the python interpreter
+-m => python to run a built-in module
+venv => create a virtual environment
+venv => name of the folder 
+
+2.pip install fastapi uvicorn 
+pip => Python's package installer
+install => tells pip to install packages
+fastapi => installs the FastAPI framework
+uvicorn => installs the server needed to run your FastAPI application
+
+3.uvicorn main:app --reload
+uvicorn => starts the server
+main => your Python file main.py
+: => tells Uvicorn to access something inside main
+app => your FastAPI object: app = FastAPI()
+--reload => automatically restarts the server when you change your code
