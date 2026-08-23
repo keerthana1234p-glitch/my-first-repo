@@ -14,7 +14,6 @@ C → Create / get
 R → Read   / post
 U → Update / put
 D → Delete  
-
 FastAPI + CRUD = Building an API that can create, read, update, and delete data
 
 
