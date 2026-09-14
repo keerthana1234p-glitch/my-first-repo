@@ -1,0 +1,32 @@
+
+15/9/26 learning
+
+
+1. Chunks = Divide java script into smaller files.
+2. <meta name="viewport" content="width=device-width, initial-scale=1"> = meta gives instruction to the browser, viewport means the visuality to the user, content web page width equal to the user device screen width ,initial scale means the zoom level should be normally 100%  
+ 3. anti aliased = the edges of the text look smoother
+
+
+______________________________________________ SYSTEM DESIGN 80/20 RULE____________________________________________________________________ 
+1. client and server = client is user server is backend to communicate with server the client need to follow some protocols that is sending a http request and if it is correct the backend will send a http responses.
+ HTTP = http is a protocol used to communicate between the client and server through requests and response.
+2.HTTP Methods = get , post , put, delete
+3. API = Application programming interface
+4.Authentication = ex: verifying the user login credentials 
+5. Replication = 2 databases are there while working if 1 got disconnected the another one will take the work and later the db1 can updated via db2 , when db1 is not working it will switch to the db2 it will be called as failover in db1 and all the data available in d2  
+6.Scaling = Scaling means increasing a system's capacity so it can handle more users ,requests or data
+   2types of scaling
+6.1 vertical scaling   Ex: before 4gb ram and 2 CPU after 16gb ram and 8cpu  (1machine)
+6.2 Horizontal scaling (more machine)  
+          Ex:   Users
+               ↓
+      ┌──────┼──────┐
+      ↓      ↓      ↓
+    Server1 Server2 Server3
+7. Load Balancer = When an application has multiple servers, a load balancer distributes incoming user requests among the available servers. If one server fails, it stops sending requests to that server and sends them to healthy servers. Depending on the load-balancing strategy, it can also distribute requests based on server load.
+8. Caching = Caching means storing frequently requested data temporarily so future requests can get it faster without repeatedly querying the database.
+9. Reliability = Ability of a system to keep working correctly even when failures happen.
+
+
+
+
